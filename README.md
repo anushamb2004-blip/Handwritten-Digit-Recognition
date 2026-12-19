@@ -1,5 +1,7 @@
 # Handwritten Digit Recognition using CNN
 
+**Live demo:** https://handwritten-digit-recognition-tzzscysu75ec5eebq2mbhw.streamlit.app/
+
 A web app that recognises a handwritten digit (0-9) drawn on a canvas.
 It uses a Convolutional Neural Network (CNN) trained on the MNIST dataset
 and a Streamlit interface.
